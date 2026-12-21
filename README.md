@@ -114,6 +114,14 @@ Both variants use the **YTOT YT10115-5MP+IR0623 6mm F1.0 starlight lens**, diffe
 
 ---
 
+## 5. Software
+
+Raspberry Pi driver and camera stack installation, configuration, and dual-camera usage (Raspberry Pi 5, one or two CAM-AR0234-GS modules) are covered in the software user manual:
+
+- [SOFTWARE_USER_MANUAL.md](SOFTWARE_USER_MANUAL.md) — based on the [Kurokesu AR0234 open-source stack](https://github.com/Kurokesu/ar0234-rpi-driver)
+
+---
+
 ## Support
 
 | | |
